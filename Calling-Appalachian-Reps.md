@@ -1,0 +1,31 @@
+## Get in the mood
+
+Watch [this music video](https://www.youtube.com/watch?v=Nv644ipg2Ss) which, IMHO is the best song ever about phone calls.
+
+## Register
+
+Visit the calling page at <https://publicmeetings.herokuapp.com/meetings/call-us-rep/>.  The first time you visit, you'll be prompted to register by entering your e-mail address.  This app doesn't use passwords.  Instead, it sends a link to your email account which, when clicked, will log you in.  If you've ever used the "magic link" in Slack, this works much the same way.
+
+### Log your first call
+
+After you click the login link in your email, you should end up back at <https://www.youtube.com/watch?v=Nv644ipg2Ss>.  The app automatically picks a representative that doesn't have any scheduled meetings that we know about and who has gotten few previous calls.
+
+Call the phone number listed under "Contact information".
+
+### No one answered
+
+If you don't get someone on the phone, leave the "I was able to contact this representative" checkbox unchecked and scroll down to the bottom of the form.  Click "Submit" button.
+
+### I got someone on the line
+
+Ask the person on the phone when the representative's next town hall meeting will be held.  Try to get as much information as possible about the event and fill it out in the appropriate fields.
+
+If the representative doesn't have any scheduled meetings coming up, ask when the last meeting was held.
+
+Finally, ask if there is a place where the representative posts public meetings.  Put any details or links in the text area at the bottom of the form.
+
+Click the "Submit" button.
+
+### Call another rep
+
+When you submit the form, you'll automatically be presented with another rep to call.  If you have the time, go for it!
