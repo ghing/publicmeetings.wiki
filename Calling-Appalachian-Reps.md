@@ -20,7 +20,7 @@ If you don't get someone on the phone, leave the "I was able to contact this rep
 
 Ask the person on the phone when the representative's next town hall meeting will be held.  Try to get as much information as possible about the event and fill it out in the appropriate fields.
 
-Put any notes that aren't related to meetings in the first text area.  This might be a different number to call, or when to check back if meetings are in the works but not yet scheduled.  Here's an example:
+Put any notes that aren't related to meetings in the text area labeled "Put any notes from your call or e-mail with the representative here".  This information might include a different number to call, or when to check back if meetings are in the works but not yet scheduled.  Here's an example:
 
 > No one answered when I called the D.C. number.
 >
@@ -32,7 +32,7 @@ Put any notes that aren't related to meetings in the first text area.  This migh
 
 If the representative doesn't have any scheduled meetings coming up, ask when the last meeting was held.
 
-Finally, ask if there is a place where the representative posts public meetings.  Put any details or links in the text area at the bottom of the form.  Here's an example:
+Finally, ask if there is a place where the representative posts public meetings.  Put any details or links in the text area at the bottom of the form labeled "What's the best way for constituents to learn about upcoming public meetings?".  Here's an example:
 
 > The district scheduler for the representative said that the Warren Office was the main office and that constituents could call at  330-373-0074 and ask for the district scheduler, Deb Hayes.  She said the details for the meeting would be shared with local media and would likely be tweeted by the rep and put on the representative's Facebook page.
 
