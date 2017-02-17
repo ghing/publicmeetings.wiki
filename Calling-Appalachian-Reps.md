@@ -8,7 +8,7 @@ Visit the calling page at <https://publicmeetings.herokuapp.com/meetings/call-us
 
 ### Log your first call
 
-After you click the login link in your email, you should end up back at <https://www.youtube.com/watch?v=Nv644ipg2Ss>.  The app automatically picks a representative that doesn't have any scheduled meetings that we know about and who has gotten few previous calls.
+After you click the login link in your email, you should end up back at <https://publicmeetings.herokuapp.com/meetings/call-us-rep/>.  The app automatically picks a representative that doesn't have any scheduled meetings that we know about and who hasn't been called.
 
 Call the phone number listed under "Contact information".
 
@@ -20,9 +20,21 @@ If you don't get someone on the phone, leave the "I was able to contact this rep
 
 Ask the person on the phone when the representative's next town hall meeting will be held.  Try to get as much information as possible about the event and fill it out in the appropriate fields.
 
+Put any notes that aren't related to meetings in the first text area.  This might be a different number to call, or when to check back if meetings are in the works but not yet scheduled.  Here's an example:
+
+> No one answered when I called the D.C. number.
+>
+> I called the Youngstown office at (330) 740-0193 and the person I spoke with said to call the district scheduler in the Warren Office (I believe their name is Deb Hayes).
+>
+> Warren Office number is 330.373.0074.
+>
+> I called the office and asked for the scheduler and she said that there isn't a meeting scheduled during district work period, but they are planning one for "several weeks out".
+
 If the representative doesn't have any scheduled meetings coming up, ask when the last meeting was held.
 
-Finally, ask if there is a place where the representative posts public meetings.  Put any details or links in the text area at the bottom of the form.
+Finally, ask if there is a place where the representative posts public meetings.  Put any details or links in the text area at the bottom of the form.  Here's an example:
+
+> The district scheduler for the representative said that the Warren Office was the main office and that constituents could call at  330-373-0074 and ask for the district scheduler, Deb Hayes.  She said the details for the meeting would be shared with local media and would likely be tweeted by the rep and put on the representative's Facebook page.
 
 Click the "Submit" button.
 
